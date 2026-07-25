@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Next Handyman — Handyman in Phoenix | Free Quotes</title>
+<meta name="description" content="Your Next Handyman — trusted Handyman in Phoenix. Licensed & insured. Call (480) 646-6745 for a free, no-obligation quote.">
+<style>
+  :root{
+    /* ---- BRAND: change these two lines to reskin the whole site ---- */
+    --primary:#1f5fbf;   /* deep, trustworthy base */
+    --accent:#ff7a1a;    /* warm CTA / highlight */
+    --ink:#111a24;
+
+    --primary-700:color-mix(in oklab, var(--primary), black 24%);
+    --primary-100:color-mix(in oklab, var(--primary), white 84%);
+    --primary-050:color-mix(in oklab, var(--primary), white 93%);
+    --accent-600:color-mix(in oklab, var(--accent), black 16%);
+    --accent-050:color-mix(in oklab, var(--accent), white 86%);
+    --accent-line:color-mix(in oklab, var(--accent), white 55%);
+    --ink-60:color-mix(in oklab, var(--ink), white 42%);
+    --ink-40:color-mix(in oklab, var(--ink), white 60%);
+    --line:color-mix(in oklab, var(--ink), white 87%);
+    --bg:color-mix(in oklab, var(--primary), white 96%);
+    --paper:#ffffff;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+  svg{display:block}
+  a{color:var(--primary);text-decoration:none}
+  a:hover{color:var(--accent-600)}
+  h1,h2,h3{text-wrap:balance}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;font:inherit;font-weight:700;border:none;border-radius:11px;padding:14px 20px;cursor:pointer;letter-spacing:.2px;line-height:1;transition:transform .15s,box-shadow .15s,background .15s,border-color .15s,color .15s;white-space:nowrap}
+  .btn svg{width:1.15em;height:1.15em;flex:none}
+  .btn-call{background:var(--accent);color:#fff;box-shadow:0 8px 20px color-mix(in oklab,var(--accent),transparent 60%)}
+  .btn-call:hover{background:var(--accent-600);color:#fff;transform:translateY(-1px)}
+  .btn-ghost{background:rgba(255,255,255,.10);color:#fff;border:1px solid rgba(255,255,255,.42)}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+  .btn-outline{background:transparent;color:var(--primary);border:1.5px solid var(--line)}
+  .btn-outline:hover{border-color:var(--accent);color:var(--accent-600)}
+  .btn-block{width:100%}
+
+  /* offer bar */
+  .offer{background:var(--ink);color:#fff;text-align:center;font-size:13px;font-weight:600;padding:9px 20px;letter-spacing:.2px}
+  .offer b{color:var(--accent);font-weight:800}
+
+  /* header */
+  .hdr{position:sticky;top:0;z-index:50;background:color-mix(in oklab,var(--paper),transparent 5%);backdrop-filter:saturate(1.5) blur(9px);border-bottom:1px solid var(--line);transition:box-shadow .2s}
+  .hdr.scrolled{box-shadow:0 8px 24px rgba(16,32,43,.09)}
+  .hdr .wrap{display:flex;align-items:center;gap:16px;height:66px}
+  .brand{display:flex;align-items:center;gap:11px;min-width:0}
+  .mono{flex:none;width:42px;height:42px;border-radius:11px;background:linear-gradient(155deg,var(--primary),var(--primary-700));color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px;letter-spacing:.5px}
+  .brand .bn{display:flex;flex-direction:column;line-height:1.12;min-width:0}
+  .brand b{font-size:17px;font-weight:800;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .brand small{font-size:11px;color:var(--ink-60);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .nav{display:none;gap:26px;margin-left:22px}
+  .nav a{color:var(--ink);font-weight:600;font-size:15px}
+  .nav a:hover{color:var(--accent-600)}
+  .hdr .cta{margin-left:auto;display:flex;align-items:center;gap:10px}
+  .hdr .btn-call{padding:10px 14px}
+  .hdr .num{display:none}
+  @media(min-width:560px){.hdr .num{display:inline}}
+  @media(min-width:940px){.nav{display:flex}}
+
+  /* hero */
+  .hero{position:relative;color:#fff;overflow:hidden;
+    background:
+      radial-gradient(1100px 480px at 82% -12%, rgba(255,255,255,.14), transparent 60%),
+      repeating-linear-gradient(135deg, rgba(255,255,255,.05) 0 1px, transparent 1px 26px),
+      linear-gradient(158deg, var(--primary), var(--primary-700));}
+  .hero-bg{position:absolute;inset:0;z-index:0}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;display:block}
+  .hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(112deg, color-mix(in oklab,var(--primary),transparent 4%), color-mix(in oklab,var(--primary),transparent 16%) 52%, color-mix(in oklab,var(--primary-700),transparent 30%))}
+  .hero .wrap{position:relative;z-index:2;padding:44px 22px 54px;display:grid;gap:34px}
+  @media(min-width:960px){.hero .wrap{grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:64px 22px 74px}}
+  .live{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:700;letter-spacing:.3px;color:#fff;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);padding:7px 14px;border-radius:999px;white-space:nowrap;max-width:100%}
+  .dot{width:9px;height:9px;border-radius:50%;background:#42d392;box-shadow:0 0 0 0 rgba(66,211,146,.6);animation:pulse 2.2s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(66,211,146,.55)}70%{box-shadow:0 0 0 8px rgba(66,211,146,0)}100%{box-shadow:0 0 0 0 rgba(66,211,146,0)}}
+  .eyebrow{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);margin:0 0 2px}
+  .hero h1{font-size:clamp(2.1rem,5.6vw,3.5rem);line-height:1.04;letter-spacing:-.022em;margin:14px 0 0;font-weight:850}
+  .hero .sub{font-size:clamp(1.02rem,1.4vw,1.2rem);color:rgba(255,255,255,.88);margin:16px 0 0;max-width:42ch;text-wrap:pretty}
+  .hstars{display:flex;align-items:center;gap:10px;margin-top:18px;font-weight:700;font-size:15px}
+  .hstars .s{color:var(--accent);letter-spacing:2px;font-size:17px}
+  .hstars .muted{color:rgba(255,255,255,.72);font-weight:600}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+  .cta-row .btn{padding:16px 22px}
+  .reassure{display:flex;flex-wrap:wrap;gap:9px 18px;margin-top:20px;color:rgba(255,255,255,.82);font-size:13.5px;font-weight:600}
+  .reassure span{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+  .reassure svg{width:15px;height:15px;color:var(--accent)}
+
+  /* quote widget */
+  .qw{background:var(--paper);color:var(--ink);border-radius:16px;box-shadow:0 26px 64px rgba(9,20,32,.34);border:1px solid rgba(255,255,255,.5);overflow:hidden}
+  .qw-head{padding:20px 22px 16px;border-bottom:1px solid var(--line);background:linear-gradient(var(--primary-050),var(--paper))}
+  .qw-title{font-size:1.2rem;font-weight:850;letter-spacing:-.01em}
+  .qw-sub{font-size:13px;color:var(--ink-60);margin-top:3px;font-weight:600}
+  .qw-prog{display:flex;gap:6px;margin-top:14px}
+  .qw-prog span{height:5px;flex:1;border-radius:3px;background:var(--line);transition:background .2s}
+  .qw-prog span.on{background:var(--accent)}
+  .qw-steplbl{font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--ink-40);margin-top:9px}
+  .qw-body{padding:20px 22px 22px}
+  .qw-q{font-size:1.05rem;font-weight:800;margin-bottom:14px;letter-spacing:-.01em}
+  .chips{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .chip{font:inherit;font-weight:700;font-size:14px;text-align:left;padding:13px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s,transform .1s}
+  .chip:hover{border-color:var(--accent);background:var(--accent-050)}
+  .chip:active{transform:scale(.98)}
+  .opts{display:flex;flex-direction:column;gap:10px}
+  .opt{font:inherit;text-align:left;padding:14px 16px;border:1.5px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;transition:border-color .15s,background .15s}
+  .opt:hover{border-color:var(--accent);background:var(--accent-050)}
+  .opt b{display:block;font-size:15px;font-weight:800;color:var(--ink)}
+  .opt span{display:block;font-size:13px;color:var(--ink-60);margin-top:2px;font-weight:600}
+  .qw-back{background:none;border:none;font:inherit;font-weight:700;font-size:13px;color:var(--ink-60);cursor:pointer;padding:0 0 12px;display:inline-flex;gap:5px;align-items:center}
+  .qw-back:hover{color:var(--accent-600)}
+  .field{margin-top:12px}
+  .field label{display:block;font-size:12.5px;font-weight:700;margin-bottom:6px}
+  .field .o{color:var(--ink-40);font-weight:600}
+  .field input,.field select,.field textarea{width:100%;font:inherit;padding:13px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+  .field textarea{resize:vertical;min-height:88px}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 4px color-mix(in oklab,var(--primary),transparent 86%)}
+  .qw .btn-call{margin-top:16px;padding:15px}
+  .consent{margin-top:11px;font-size:11.5px;color:var(--ink-40);text-align:center;line-height:1.5}
+  .qw-done{text-align:center;padding:8px 4px 6px}
+  .qw-check{width:56px;height:56px;border-radius:50%;background:var(--accent-050);color:var(--accent-600);display:grid;place-items:center;font-size:28px;font-weight:800;margin:0 auto 14px}
+  .qw-done h4{margin:0;font-size:1.25rem;font-weight:850}
+  .qw-done p{margin:10px 0 0;color:var(--ink-60);font-size:.98rem}
+
+  /* trust strip */
+  .trust{background:var(--paper);border-bottom:1px solid var(--line)}
+  .trust .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:13px 26px;padding:18px 22px}
+  .tbadge{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:14.5px}
+  .ck{width:22px;height:22px;border-radius:50%;background:var(--accent-050);color:var(--accent-600);display:grid;place-items:center;flex:none}
+  .ck svg{width:12px;height:12px}
+
+  /* stat band */
+  .stats{background:var(--primary);color:#fff}
+  .stats .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 12px;padding:34px 22px;text-align:center}
+  @media(min-width:720px){.stats .wrap{grid-template-columns:repeat(4,1fr)}}
+  .stat .n{font-size:clamp(1.9rem,4vw,2.5rem);font-weight:850;letter-spacing:-.02em;color:#fff}
+  .stat .l{font-size:13px;color:rgba(255,255,255,.75);margin-top:4px;font-weight:600}
+
+  /* section shell */
+  .sec{padding:60px 0}
+  .kicker{font-size:12.5px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;color:var(--accent-600)}
+  .sec h2{font-size:clamp(1.7rem,3.5vw,2.5rem);line-height:1.08;letter-spacing:-.022em;margin:10px 0 0;font-weight:850}
+  .lede{color:var(--ink-60);font-size:1.08rem;margin:13px 0 0;max-width:58ch;text-wrap:pretty}
+
+  /* services */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:18px;margin-top:36px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:24px;transition:transform .16s,box-shadow .16s,border-color .16s}
+  .card:hover{transform:translateY(-3px);box-shadow:0 18px 44px rgba(16,32,43,.11);border-color:var(--accent-line)}
+  .ic{width:52px;height:52px;border-radius:13px;background:var(--accent-050);color:var(--accent-600);display:grid;place-items:center;margin-bottom:15px}
+  .ic svg{width:26px;height:26px}
+  .card h3{margin:0 0 7px;font-size:1.18rem;font-weight:800;letter-spacing:-.01em}
+  .card p{margin:0;color:var(--ink-60);font-size:.97rem;text-wrap:pretty}
+
+  /* why us */
+  .why{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .why .grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:36px}
+  .why .item{display:flex;gap:14px;align-items:flex-start}
+  .why .wi{width:46px;height:46px;border-radius:12px;background:var(--primary-050);color:var(--primary);display:grid;place-items:center;flex:none}
+  .why .wi svg{width:24px;height:24px}
+  .why h3{margin:2px 0 5px;font-size:1.06rem;font-weight:800}
+  .why p{margin:0;color:var(--ink-60);font-size:.95rem}
+
+  /* process */
+  .proc{display:grid;grid-template-columns:1fr;gap:16px;margin-top:38px;counter-reset:step}
+  @media(min-width:760px){.proc{grid-template-columns:repeat(3,1fr);gap:20px}}
+  .pstep{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:26px 24px}
+  .pstep .pn{width:40px;height:40px;border-radius:11px;background:var(--primary);color:#fff;display:grid;place-items:center;font-weight:850;font-size:17px;margin-bottom:14px}
+  .pstep h3{margin:0 0 6px;font-size:1.12rem;font-weight:800}
+  .pstep p{margin:0;color:var(--ink-60);font-size:.96rem}
+
+  /* testimonials */
+  .revs{background:linear-gradient(160deg,var(--primary-050),var(--paper));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:34px}
+  .rev{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:24px}
+  .rev .s{color:var(--accent);letter-spacing:2px;font-size:16px}
+  .rev p{margin:12px 0 0;font-size:1rem;line-height:1.55;color:var(--ink);text-wrap:pretty}
+  .rev .who{margin-top:16px;font-weight:800;font-size:.95rem}
+  .rev .who small{display:block;color:var(--ink-60);font-weight:600;margin-top:1px}
+
+  /* area + guarantee */
+  .area .wrap{display:grid;gap:26px}
+  @media(min-width:840px){.area .wrap{grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}}
+  .arealist{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .arealist span{display:inline-flex;align-items:center;gap:7px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-weight:700;font-size:14px}
+  .arealist svg{width:15px;height:15px;color:var(--accent-600)}
+  .guar{background:var(--primary);color:#fff;border-radius:18px;padding:32px 30px;box-shadow:0 24px 60px rgba(16,32,43,.2)}
+  .guar .gt{font-size:1.35rem;font-weight:850;letter-spacing:-.01em}
+  .guar p{margin:12px 0 0;color:rgba(255,255,255,.85)}
+  .guar ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+  .guar li{display:flex;gap:10px;align-items:flex-start;font-weight:600}
+  .guar li svg{width:20px;height:20px;color:var(--accent);flex:none;margin-top:1px}
+
+  /* contact / quote */
+  .getq{background:var(--bg)}
+  .getq .wrap{display:grid;gap:32px;padding:60px 22px}
+  @media(min-width:860px){.getq .wrap{grid-template-columns:1fr 1fr;gap:52px;align-items:start}}
+  .reasons{list-style:none;padding:0;margin:22px 0 24px;display:grid;gap:12px}
+  .reasons li{display:flex;gap:11px;align-items:flex-start;font-weight:600}
+  .form{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 20px 54px rgba(16,32,43,.09)}
+  .form h3{margin:0;font-size:1.26rem;font-weight:850;letter-spacing:-.01em}
+  .form .fsub{margin:6px 0 4px;color:var(--ink-60);font-size:.95rem}
+  .form .btn-call{margin-top:16px;padding:16px}
+  .privacy{margin-top:12px;font-size:12px;color:var(--ink-40);text-align:center;line-height:1.5}
+  .ok{display:none;margin-top:16px;padding:14px 16px;border-radius:11px;background:var(--accent-050);border:1px solid var(--accent-line);color:var(--accent-600);font-weight:700}
+  .callrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:6px}
+  .callrow .hours{font-size:13.5px;color:var(--ink-60);font-weight:600}
+
+  /* footer */
+  .foot{background:var(--ink);color:rgba(255,255,255,.72)}
+  .foot .wrap{padding:42px 22px;display:flex;flex-wrap:wrap;gap:22px 40px;align-items:center;justify-content:space-between}
+  .foot .fb{display:flex;align-items:center;gap:12px;color:#fff}
+  .foot .fb b{font-size:16px}
+  .foot .fb .dim{color:rgba(255,255,255,.55);font-size:13px}
+  .foot .meta{font-size:14px;line-height:1.75}
+  .foot .meta a{color:#fff}
+  .foot .dim{color:rgba(255,255,255,.5)}
+
+  /* work gallery / image slots */
+  .work .wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:34px}
+  .shot{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;
+    background:repeating-linear-gradient(135deg, rgba(255,255,255,.05) 0 1px, transparent 1px 20px), linear-gradient(150deg, var(--primary), color-mix(in oklab, var(--accent), var(--primary) 42%))}
+  .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;display:block}
+  .wcap{position:absolute;left:0;right:0;bottom:0;z-index:2;margin:0;padding:26px 14px 12px;color:#fff;font-weight:700;font-size:13px;letter-spacing:.2px;background:linear-gradient(transparent, rgba(9,20,32,.74))}
+
+  /* mobile dock */
+  .dock{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:color-mix(in oklab,var(--paper),transparent 3%);backdrop-filter:blur(9px);border-top:1px solid var(--line)}
+  .dock .btn{flex:1;padding:14px}
+  .dock .btn-outline{border-color:var(--primary);color:var(--primary)}
+  @media(max-width:720px){.dock{display:flex}body{padding-bottom:76px}}
+</style>
+</head>
+<body>
+
+
+
+  <!-- ===== OFFER BAR ===== -->
+  <div class="offer">Free estimates • No-obligation quotes • Serving Phoenix today</div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="hdr">
+    <div class="wrap">
+      <div class="brand">
+        <span class="mono">YN</span>
+        <span class="bn"><b>Your Next Handyman</b><small>Licensed &amp; insured</small></span>
+      </div>
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#quote">Contact</a>
+      </nav>
+      <div class="cta">
+        <a class="btn btn-call" href="tel:+14806466745" aria-label="Call Your Next Handyman at (480) 646-6745">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.9c1.4 2.8 3.7 5.1 6.5 6.5l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.4.6 3.7.6.6 0 1 .5 1 1V20c0 .6-.4 1-1 1C10.5 21 3 13.5 3 4.1c0-.6.5-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.7.1.4 0 .8-.2 1l-2.2 2.1z"/></svg>
+          <span class="num">(480) 646-6745</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-bg"><!-- Optional hero photo — set  (e.g. images/hero.png): a wide shot of a finished job, the crew, or the truck. Falls back to the brand gradient if missing. -->
+      
+    </div>
+    <div class="wrap">
+      <div>
+        <span class="live"><span class="dot"></span> Now serving Phoenix &amp; nearby</span>
+        <p class="eyebrow">Phoenix • Handyman</p>
+        <h1>The Last Handyman You’ll Ever Need to Call</h1>
+        <p class="sub">Neighborhood-favorite repairs and installs — 4.8 stars and trusted across the Valley.</p>
+        <div class="hstars"><span class="s">★★★★★</span> <span>4.8</span> <span class="muted">Rated by local customers</span></div>
+        <div class="cta-row">
+          <a class="btn btn-call" href="tel:+14806466745"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.9c1.4 2.8 3.7 5.1 6.5 6.5l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.4.6 3.7.6.6 0 1 .5 1 1V20c0 .6-.4 1-1 1C10.5 21 3 13.5 3 4.1c0-.6.5-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.7.1.4 0 .8-.2 1l-2.2 2.1z"/></svg> Call (480) 646-6745</a>
+          <a class="btn btn-ghost" href="#qw">Get a Free Quote →</a>
+        </div>
+        <div class="reassure">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Free estimates</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> No obligation</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Financing available</span>
+        </div>
+      </div>
+
+      <!-- quick quote widget -->
+      <div class="qw" id="qw">
+        <div class="qw-head">
+          <div class="qw-title">Get your free quote</div>
+          <div class="qw-sub">Takes 30 seconds — no obligation.</div>
+          <div class="qw-prog"><span class="on"></span><span></span><span></span></div>
+          <div class="qw-steplbl">Step 1 of 3</div>
+        </div>
+        <div class="qw-body">
+          <div class="qw-step" data-step="0">
+            <div class="qw-q">What do you need help with?</div>
+            <div class="chips">
+              
+              <button class="chip" data-issue="Home Repairs">Home Repairs</button>
+              
+              <button class="chip" data-issue="Drywall &amp; Painting">Drywall &amp; Painting</button>
+              
+              <button class="chip" data-issue="Mounting &amp; Installs">Mounting &amp; Installs</button>
+              
+              <button class="chip" data-issue="Honey-Do Lists">Honey-Do Lists</button>
+              
+              <button class="chip" data-issue="Something else">Something else</button>
+            </div>
+          </div>
+          <div class="qw-step" data-step="1" hidden>
+            <button class="qw-back" data-back>← Back</button>
+            <div class="qw-q">How soon do you need it?</div>
+            <div class="opts">
+              <button class="opt" data-urg="Emergency"><b>It's urgent</b><span>Active problem or damage</span></button>
+              <button class="opt" data-urg="This week"><b>As soon as possible</b><span>Within the next week or so</span></button>
+              <button class="opt" data-urg="Planning"><b>Just getting quotes</b><span>Planning ahead, no rush</span></button>
+            </div>
+          </div>
+          <div class="qw-step" data-step="2" hidden>
+            <button class="qw-back" data-back>← Back</button>
+            <div class="qw-q">Where should we send your quote?</div>
+            <form id="qwform">
+              <div class="field"><label for="qw-name">Full name</label><input id="qw-name" type="text" autocomplete="name" placeholder="Jane Smith" required></div>
+              <div class="field"><label for="qw-phone">Phone number</label><input id="qw-phone" type="tel" autocomplete="tel" placeholder="(480) 646-6745" required></div>
+              <div class="field"><label for="qw-zip">ZIP code <span class="o">(optional)</span></label><input id="qw-zip" type="text" inputmode="numeric" placeholder="ZIP"></div>
+              <button class="btn btn-call btn-block" type="submit">Get My Free Quote →</button>
+              <div class="consent">🔒 No spam, ever. Your details go straight to our team — never sold or shared.</div>
+            </form>
+          </div>
+          <div class="qw-step qw-done" data-step="3" hidden>
+            <div class="qw-check">✓</div>
+            <h4>You're all set<span id="qw-name-out"></span>!</h4>
+            <p>We got your request for <b id="qw-issue-out">your project</b>. We'll call you at <b id="qw-phone-out"></b> shortly — usually within 15 minutes during business hours.</p>
+            <a class="btn btn-call btn-block" href="tel:+14806466745" style="margin-top:18px">Prefer now? Call (480) 646-6745</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRUST STRIP ===== -->
+  <section class="trust">
+    <div class="wrap">
+      
+      <span class="tbadge"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>4.8★ Rated</span>
+      
+      <span class="tbadge"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Nextdoor Favorite</span>
+      
+      <span class="tbadge"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Free Estimates</span>
+      
+      <span class="tbadge"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Locally Owned</span>
+      
+    </div>
+  </section>
+
+  <!-- ===== STAT BAND ===== -->
+  <section class="stats">
+    <div class="wrap">
+      
+      <div class="stat"><div class="n">4.8★</div><div class="l">Average rating</div></div>
+      
+      <div class="stat"><div class="n">Trusted</div><div class="l">By your neighbors</div></div>
+      
+      <div class="stat"><div class="n">Free</div><div class="l">On-site estimates</div></div>
+      
+      <div class="stat"><div class="n">Fast</div><div class="l">Local response</div></div>
+      
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="sec" id="services">
+    <div class="wrap">
+      <span class="kicker">What we do</span>
+      <h2>Handyman services done right</h2>
+      <p class="lede">Whatever the job, Your Next Handyman get it done right the first time.</p>
+      <div class="grid">
+        
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg></div>
+          <h3>Home Repairs</h3>
+          <p>The whole to-do list handled in one visit — done right the first time.</p>
+        </article>
+        
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg></div>
+          <h3>Drywall &amp; Painting</h3>
+          <p>Patch, texture, and paint that blends in like it was never there.</p>
+        </article>
+        
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg></div>
+          <h3>Mounting &amp; Installs</h3>
+          <p>TVs, shelves, fixtures, doors, and furniture assembly.</p>
+        </article>
+        
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg></div>
+          <h3>Honey-Do Lists</h3>
+          <p>Knock out every little thing that never seems to get done.</p>
+        </article>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US ===== -->
+  <section class="sec why" id="why">
+    <div class="wrap">
+      <span class="kicker">Why homeowners choose us</span>
+      <h2>Why Phoenix homeowners call Your Next Handyman</h2>
+      <div class="grid4">
+        
+        <div class="item">
+          <div class="wi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <div><h3>On time, every time</h3><p>We show up when we say we will and respect your schedule.</p></div>
+        </div>
+        
+        <div class="item">
+          <div class="wi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <div><h3>Upfront, honest pricing</h3><p>A clear quote before we start — no surprises, no pressure.</p></div>
+        </div>
+        
+        <div class="item">
+          <div class="wi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <div><h3>Licensed &amp; insured</h3><p>Fully covered work you can trust around your home.</p></div>
+        </div>
+        
+        <div class="item">
+          <div class="wi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <div><h3>Workmanship you can count on</h3><p>We stand behind every job until you are happy with it.</p></div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESS ===== -->
+  <section class="sec">
+    <div class="wrap">
+      <span class="kicker">How it works</span>
+      <h2>Getting started is easy</h2>
+      <div class="proc">
+        
+        <div class="pstep"><div class="pn">1</div><h3>Tell us what you need</h3><p>Call or send a quick request — takes 30 seconds.</p></div>
+        
+        <div class="pstep"><div class="pn">2</div><h3>Get an upfront quote</h3><p>We assess the job and give you honest, clear pricing.</p></div>
+        
+        <div class="pstep"><div class="pn">3</div><h3>We get it done right</h3><p>Prompt, tidy, professional work — guaranteed.</p></div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RECENT WORK ===== -->
+  <section class="sec work" id="work">
+    <div class="wrap">
+      <span class="kicker">Recent work</span>
+      <h2>Recent work</h2>
+      <p class="lede">A look at the kind of handyman work we do around Phoenix.</p>
+      <div class="wgrid">
+        
+        <figure class="shot"><figcaption class="wcap">Home Repairs in Phoenix</figcaption></figure>
+        
+        <figure class="shot"><figcaption class="wcap">Drywall &amp; Painting in Phoenix</figcaption></figure>
+        
+        <figure class="shot"><figcaption class="wcap">Mounting &amp; Installs in Phoenix</figcaption></figure>
+        
+        <figure class="shot"><figcaption class="wcap">Honey-Do Lists in Phoenix</figcaption></figure>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section class="sec revs" id="reviews">
+    <div class="wrap">
+      <span class="kicker">Reviews</span>
+      <h2>What your neighbors say</h2>
+      <div class="rgrid">
+        
+        <div class="rev">
+          <div class="s">★★★★★</div>
+          <p>Showed up on time, gave a fair price, and did great work. Exactly what you want from a local pro.</p>
+          <div class="who">Sarah M.<small>Phoenix</small></div>
+        </div>
+        
+        <div class="rev">
+          <div class="s">★★★★★</div>
+          <p>Quick to respond and honest about what actually needed doing. Highly recommend to anyone nearby.</p>
+          <div class="who">David R.<small>Scottsdale</small></div>
+        </div>
+        
+        <div class="rev">
+          <div class="s">★★★★★</div>
+          <p>Professional, friendly, and cleaned up after. I will absolutely be calling them again.</p>
+          <div class="who">Jennifer L.<small>Phoenix</small></div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICE AREA + GUARANTEE ===== -->
+  <section class="sec area">
+    <div class="wrap">
+      <div>
+        <span class="kicker">Service area</span>
+        <h2>Proudly serving Phoenix &amp; nearby</h2>
+        <p class="lede">Local, reliable service across Phoenix and the surrounding communities.</p>
+        <div class="arealist">
+          
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Phoenix</span>
+          
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Scottsdale</span>
+          
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Tempe</span>
+          
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Chandler</span>
+          
+        </div>
+      </div>
+      <div class="guar">
+        <div class="gt">Our straightforward guarantee</div>
+        <p>We keep it simple: honest work, fair prices, and a job done right.</p>
+        <ul>
+          
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Free, no-obligation estimates</li>
+          
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Upfront pricing — no surprises</li>
+          
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Licensed, insured &amp; warranty-backed</li>
+          
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>We show up when we say we will</li>
+          
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT / QUOTE ===== -->
+  <section class="getq" id="quote">
+    <div class="wrap">
+      <div class="pitch">
+        <span class="kicker">Free quote</span>
+        <h2>Get your free handyman quote today</h2>
+        <p class="lede">Tell us what you need and we’ll get right back to you. No obligation, no pressure.</p>
+        <ul class="reasons">
+          <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Free, no-obligation estimates</li>
+          <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Licensed, insured &amp; warranty-backed work</li>
+          <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Fast, friendly local response</li>
+        </ul>
+        <div class="callrow">
+          <a class="btn btn-outline" href="tel:+14806466745"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.9c1.4 2.8 3.7 5.1 6.5 6.5l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.4.6 3.7.6.6 0 1 .5 1 1V20c0 .6-.4 1-1 1C10.5 21 3 13.5 3 4.1c0-.6.5-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.7.1.4 0 .8-.2 1l-2.2 2.1z"/></svg> Call (480) 646-6745</a>
+          <span class="hours">Mon–Sat 7am–6pm</span>
+        </div>
+      </div>
+
+      <form class="form" id="leadform">
+        <h3>Request your free quote</h3>
+        <p class="fsub">Prefer a form? We'll reply fast.</p>
+        <div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="Jane Smith" required></div>
+        <div class="field"><label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="(480) 646-6745" required></div>
+        <div class="field"><label for="f-service">What do you need?</label>
+          <select id="f-service" name="service" required>
+            <option value="" disabled selected>Select a service…</option>
+            
+            <option>Home Repairs</option>
+            
+            <option>Drywall &amp; Painting</option>
+            
+            <option>Mounting &amp; Installs</option>
+            
+            <option>Honey-Do Lists</option>
+            
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-details">Details <span class="o">(optional)</span></label><textarea id="f-details" name="details" placeholder="Tell us a bit about the job and the best time to reach you."></textarea></div>
+        <button class="btn btn-call btn-block" type="submit">Get My Free Quote →</button>
+        <p class="privacy">🔒 Your info goes straight to our team and is never sold or shared. No spam, ever.</p>
+        <div class="ok" id="okmsg">✓ Thanks! Your request is in — we'll call you shortly. Need help now? Call (480) 646-6745.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="foot">
+    <div class="wrap">
+      <div class="fb">
+        <span class="mono">YN</span>
+        <span><b>Your Next Handyman</b><br><span class="dim">Handyman • Phoenix</span></span>
+      </div>
+      <div class="meta">
+        <div>Serving Phoenix, Scottsdale, Tempe, Chandler</div>
+        <div><a href="tel:+14806466745">(480) 646-6745</a> · Mon–Sat 7am–6pm</div>
+        <div class="dim">© 2026 Your Next Handyman</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== MOBILE DOCK ===== -->
+  <div class="dock">
+    <a class="btn btn-outline" href="#qw">Free Quote</a>
+    <a class="btn btn-call" href="tel:+14806466745"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.9c1.4 2.8 3.7 5.1 6.5 6.5l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.4.6 3.7.6.6 0 1 .5 1 1V20c0 .6-.4 1-1 1C10.5 21 3 13.5 3 4.1c0-.6.5-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.7.1.4 0 .8-.2 1l-2.2 2.1z"/></svg> Call Now</a>
+  </div>
+
+<script>
+(function(){
+  var h=document.querySelector('.hdr');
+  var onScroll=function(){ h.classList.toggle('scrolled', window.scrollY>6); };
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  var qw=document.getElementById('qw');
+  if(qw){
+    var sel={issue:'',urg:''};
+    var steps=[].slice.call(qw.querySelectorAll('.qw-step'));
+    var segs=[].slice.call(qw.querySelectorAll('.qw-prog span'));
+    var lbl=qw.querySelector('.qw-steplbl');
+    var cur=0;
+    function show(i){
+      cur=i;
+      steps.forEach(function(st,ix){ st.hidden = ix!==i; });
+      segs.forEach(function(g,ix){ g.classList.toggle('on', ix<=Math.min(i,2)); });
+      lbl.style.visibility = i<3 ? 'visible':'hidden';
+      if(i<3) lbl.textContent='Step '+(i+1)+' of 3';
+    }
+    qw.querySelectorAll('[data-issue]').forEach(function(b){
+      b.addEventListener('click',function(){ sel.issue=b.getAttribute('data-issue'); show(1); });
+    });
+    qw.querySelectorAll('[data-urg]').forEach(function(b){
+      b.addEventListener('click',function(){ sel.urg=b.getAttribute('data-urg'); show(2); });
+    });
+    qw.querySelectorAll('[data-back]').forEach(function(b){
+      b.addEventListener('click',function(){ show(Math.max(0,cur-1)); });
+    });
+    qw.querySelector('#qwform').addEventListener('submit',function(e){
+      e.preventDefault();
+      var name=(qw.querySelector('#qw-name').value||'').trim();
+      var phone=(qw.querySelector('#qw-phone').value||'').trim()||'(480) 646-6745';
+      var issue=sel.issue||'your project';
+      var tmp=document.createElement('span'); tmp.innerHTML=issue; issue=tmp.textContent;
+      qw.querySelector('#qw-name-out').textContent = name ? (', '+name.split(' ')[0]) : '';
+      qw.querySelector('#qw-issue-out').textContent = issue.toLowerCase();
+      qw.querySelector('#qw-phone-out').textContent = phone;
+      show(3);
+    });
+    show(0);
+  }
+
+  var f=document.getElementById('leadform');
+  if(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      document.getElementById('okmsg').style.display='block';
+      f.reset();
+    });
+  }
+})();
+</script>
+</body>
+</html>
